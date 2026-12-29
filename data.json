@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-27T21:44:21.646245",
+  "timestamp": "2026-12-29T01:23:31.652112",
   "items": {
     "DGS10": {
       "name": "10Y 국채금리",
-      "value": 5.02,
+      "value": 5.04,
       "unit": "%",
       "status": 3,
       "threshold_bands": [
@@ -29,7 +29,7 @@
     },
     "BAMLH0A0HYM2": {
       "name": "HY 스프레드",
-      "value": 3.55,
+      "value": 3.53,
       "unit": "%",
       "status": 1,
       "threshold_bands": [
@@ -55,7 +55,7 @@
     },
     "DFII10": {
       "name": "10Y 실질금리",
-      "value": 2.86,
+      "value": 2.87,
       "unit": "%",
       "status": 3,
       "threshold_bands": [
@@ -81,9 +81,9 @@
     },
     "VIX": {
       "name": "VIX",
-      "value": 14.819999694824219,
+      "value": 15.430000305175781,
       "unit": "pt",
-      "status": 0,
+      "status": 1,
       "threshold_bands": [
         15,
         20,
@@ -93,6 +93,6 @@
       "weight": 2
     }
   },
-  "composite": 38,
+  "composite": 42,
   "verdict": "주의"
 }
